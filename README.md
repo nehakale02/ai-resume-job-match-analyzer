@@ -122,7 +122,7 @@ Open **http://localhost:8501** in your browser.
                                              │
                                              ▼
                              Streamlit Pastel Web Interface
-```
+
 
 ### 1. Why Composite Scoring instead of pure Cosine Similarity?
 Raw TF-IDF cosine similarity between full documents rarely exceeds 35-45% even for great candidates due to resume boilerplate (headers, addresses, graduation dates). Our composite metric factors:
@@ -134,7 +134,7 @@ Recruiters look for the formula:
 > *"Accomplished [X] as measured by [Y] by doing [Z]"*
 The built-in bullet rewriter takes any weak candidate bullet point and injects missing target skills with quantified metric placeholders.
 
----
+
 
 ## 🎓 Common Interview Questions & Answers
 
@@ -149,7 +149,7 @@ The built-in bullet rewriter takes any weak candidate bullet point and injects m
 ### Q: How does the system handle API failures or rate limits?
 **A:** `gemini_service.py` features exponential retry backoff, multi-stage JSON regex extraction (handling raw JSON, markdown-wrapped JSON, and regex block matching), and complete offline fallbacks. The core NLP matcher and ATS audit never crash even if no internet connection is present.
 
----
+
 
 ## 🧪 Testing
 
